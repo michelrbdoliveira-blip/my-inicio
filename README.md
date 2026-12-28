@@ -11,3 +11,7 @@ Digite no navegador da TV, tudo em letras minúsculas:
 michelrbdoliveira-blip.github.io/my-inicio
 
 Android 7 ou superior. Leve, feito para TV fraca.
+
+## Visual
+
+4 presets modernos selecionáveis no botão Visual, com brilho de verdade e papel de parede bonito em cada um: Roxo MY, Escuro vidro, Claro limpo e Roxo profundo. Troca na hora, fica salvo no aparelho, com ajustes parte a parte de relógio e cartões. O cartão escolhido com o controle cresce com destaque, sem empurrar os vizinhos.
